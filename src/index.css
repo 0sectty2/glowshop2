@@ -1,0 +1,113 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 98%;
+    --foreground: 240 10% 20%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 20%;
+
+    --primary: 15 90% 65%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 195 65% 85%;
+    --secondary-foreground: 240 10% 20%;
+
+    --muted: 210 40% 96%;
+    --muted-foreground: 240 5% 45%;
+
+    --accent: 330 75% 88%;
+    --accent-foreground: 240 10% 20%;
+
+    --peach: 25 95% 88%;
+    --blue: 195 65% 85%;
+    --pink: 330 75% 88%;
+    --cream: 40 60% 92%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 20% 90%;
+    --input: 220 20% 90%;
+    --ring: 15 90% 65%;
+
+    --radius: 1rem;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --shadow-soft: 0 4px 20px -4px hsl(240 10% 20% / 0.08);
+    --shadow-card: 0 2px 12px -2px hsl(240 10% 20% / 0.06);
+  }
+
+  .dark {
+    --background: 240 10% 10%;
+    --foreground: 0 0% 95%;
+    --card: 240 10% 15%;
+    --card-foreground: 0 0% 95%;
+    --popover: 240 10% 15%;
+    --popover-foreground: 0 0% 95%;
+    --primary: 15 90% 65%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 195 50% 40%;
+    --secondary-foreground: 0 0% 95%;
+    --muted: 240 10% 20%;
+    --muted-foreground: 240 5% 60%;
+    --accent: 330 60% 50%;
+    --accent-foreground: 0 0% 95%;
+    --peach: 25 80% 60%;
+    --blue: 195 50% 60%;
+    --pink: 330 60% 60%;
+    --cream: 40 40% 60%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 240 10% 25%;
+    --input: 240 10% 25%;
+    --ring: 15 90% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold tracking-tight;
+  }
+}
+
+@layer utilities {
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+}
